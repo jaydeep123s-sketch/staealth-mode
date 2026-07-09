@@ -1,0 +1,48 @@
+using System;
+using System.Windows;
+using System.Threading.Tasks;
+// Ye line niche add ki gayi hai taaki confusion door ho jaye:
+using Application = System.Windows.Application; 
+
+namespace KabirAI
+{
+    public partial class App : Application
+    {
+        protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+
+            // Ensure app does not exit when all windows are hidden
+            ShutdownMode = ShutdownMode.OnExplicitShutdown;
+
+            // Global exception handling for UI thread
+            DispatcherUnhandledException += App_DispatcherUnhandledException;
+            
+            // Task scheduler exception handling
+            TaskScheduler.UnobservedTaskException += TaskScheduler_UnobservedTaskException;
+        }
+
+        private void App_DispatcherUnhandledException(object sender, 
+            System.Windows.Threading.DispatcherUnhandledExceptionEventArgs e)
+        {
+            // Log error and show message, but don't crash
+            System.Diagnostics.Debug.WriteLine($"UI Exception: {e.Exception.Message}");
+            MessageBox.Show($"An unexpected error occurred: {e.Exception.Message}", 
+                "Kabir AI Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+            e.Handled = true; // Prevent app from closing
+        }
+
+        private void TaskScheduler_UnobservedTaskException(object sender, 
+            UnobservedTaskExceptionEventArgs e)
+        {
+            System.Diagnostics.Debug.WriteLine($"Task Exception: {e.Exception.Message}");
+            e.SetObserved(); // Prevent process crash
+        }
+
+        protected override void OnExit(ExitEventArgs e)
+        {
+            // Cleanup resources that need application-level disposal
+            base.OnExit(e);
+        }
+    }
+}

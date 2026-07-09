@@ -1,0 +1,13 @@
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\OverlayWindow.baml
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\App.baml
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\OverlayWindow.g.cs
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI_MarkupCompile.cache
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.g.resources
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.AssemblyInfo.cs
+C:\Users\admin\Downloads\w\KabirAI\obj\Debug\net8.0-windows\KabirAI.csproj.CoreCompileInputs.cache
